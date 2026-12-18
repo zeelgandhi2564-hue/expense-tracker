@@ -31,6 +31,7 @@ function Thistory() {
                             </div>
                             <table className="table">
                                 <tr>
+                                    
                                     <th>Title</th>
                                     <th>Category</th>
                                     <th>Date</th>
