@@ -1,0 +1,117 @@
+.register {
+  height: 100vh;
+  display: block;
+  width: 100%;
+  display: contents;
+}
+
+.register-container {
+  height: 100%;
+}
+
+.register-page {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+.left-register {
+  width: 50%;
+  display: flex;
+  background-color: white;
+  justify-content: center;
+  padding: 7%;
+  position: relative;
+}
+.left-register-absolute {
+  background-color: rgba(151, 168, 192, 1);
+  height: 88%;
+  width: 87%;
+  position: absolute;
+  border-radius: 0 56% 56% 0;
+  transform: scale(1.6);
+  z-index: 0;
+  margin-left: -160px;
+}
+.Logoo {
+  color: rgb(43, 0, 128);
+  align-items: center;
+  text-align: center;
+  margin-left: 10px;
+  font-size: 65px;
+  font-family: math;
+  font-weight: 700;
+  margin: 0;
+}
+.left-register {
+  width: 50%;
+  display: flex;
+  background-color: white;
+  justify-content: center;
+  padding: 7%;
+  position: relative;
+}
+.heading {
+  flex-direction: column;
+  position: relative;
+  margin: auto;
+}
+
+.smal-head {
+  font-size: 15px;
+  text-align: center;
+  color: #564f98;
+}
+
+.wallet-ico {
+    color: blue;
+    font-size: 65px;
+    margin-bottom: -68px;
+    margin-left: -11px;
+}
+
+.register-r {
+  background-color: white;
+  padding: 11%;
+  border: none;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+}
+.register h3 {
+    color: #1a11ed;
+    font-size: 29px;
+    font-weight: 900;
+    font-family: system-ui;
+}
+.text {
+    width: calc(100% - 28px);
+    padding: 12px;
+    margin: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+.submit {
+    width: 95%; 
+    padding: 12px;
+    margin-top: 15px;
+    background: #1746d2;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+.register p {
+    color: #1746d2;
+    margin-top: 4px;
+
+}
+.loginn {
+    color: #21134f;
+    display: contents;
+}
+.small-text {
+    margin-top: 21px;
+    color: blue;
+}

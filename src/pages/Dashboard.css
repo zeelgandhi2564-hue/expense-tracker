@@ -1,0 +1,280 @@
+.body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.Dashboard {
+    width:80%;
+}
+
+.dashboard {
+    display: flex;
+    border-radius: 15px;
+    background: #f7f5ff;
+}
+.dash {
+    color: #fff;
+}
+.sidebar {
+    width: 20%;
+    background: #21134f;
+    color: white;
+    padding: 25px 15px;
+    display: flex;
+    flex-direction: column;
+
+}
+.sidebar h2 {
+    font-size: 37px;
+    text-align: center;
+}
+
+.sidebar li {
+    padding: 15px 10px;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.sidebar li:hover {
+    background-color: #7045d8;
+}
+
+.logout {
+    margin-top: 20px;
+    padding: 12px;
+    background: #5b2cca;
+    color: white;
+    border: none;
+    border-radius: 8px;
+}
+
+.dashboard-content {
+    flex: 1;
+    padding: 30px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    color: #21134f;
+    font-size: 35px;
+    font-family: math;
+    margin-bottom: -5px;
+}
+
+.header p {
+    color: #888;
+    margin-top: 8px;
+}
+
+.profile {
+    background: #7045d8;
+    color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-bottom: 25px;
+     padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    margin-top: -27px;
+}
+
+.list h2 {
+    font-size: 23px;
+    margin-top: -6px;
+
+}
+
+.list span {
+    color: green;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.purple {
+    background: #e38de173;
+    width: 230px;
+    border-radius: 20px;
+    height: 136px;
+    display: flex;
+}
+.list-ic {
+    color: rgb(127, 71, 200);
+    display: flex;
+    font-size: 30px;
+    padding: 21px;
+    margin-right: -16px;
+    border-radius: 33px;
+}
+.arrow-ic {
+    color: rgb(18, 235, 76);
+    display: flex;
+    font-size: 30px;
+    padding: 21px;
+    margin-right: -16px;
+    border-radius: 33px;
+}
+.red-arrow-ic {
+    color: rgb(255, 0, 0);
+    font-size: 30px;
+    top: -10px;
+    padding: 21px;
+    margin-right: -16px;
+    border-radius: 42px;
+}
+
+.green {
+    background: #34cb4778;
+    width: 230px;
+    border-radius: 20px;
+    height: 136px;
+    display: flex;
+}
+
+.pink {
+    display:flex;
+    background: #f18b8b;
+    width: 230px;
+    border-radius: 20px;
+    height: 136px;
+}
+.list-text {
+    padding: 10px;
+    text-align: left;
+}
+.list p {
+    color: #555;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.pink span {
+    color: red;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.expense-chart{
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    width: 100%;
+}
+.box-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.box-header a {
+    color: #3730a3;
+    text-decoration: none;
+    font-weight: 600;
+}
+.arrow-d {
+    font-size: 20px;
+    margin-left: 5px;
+    color: #3730a3;
+}
+.transaction {
+    display: flex;
+    align-items: center;
+    padding: 8px;
+    border-bottom: 1px solid #eee;
+    gap: 15px;
+}
+.icon {
+    color: #ea2009;
+    border-radius: 40%;
+    font-size: 25px;
+    width: 45px;
+}
+.iconbagl {
+    color: #eaa709;
+    border-radius: 40%;
+    font-size: 25px;
+    width: 45px;
+}
+.iconsal {
+    color: #07b8df;
+    border-radius: 40%;
+    font-size: 25px;
+    width: 45px;
+}
+.iconcar {
+    color: #3d04fa;
+    border-radius: 40%;
+    font-size: 25px;
+    width: 45px;
+}
+
+.details h4 {
+    margin: 0;
+    color: #25254a;
+}
+.details p {
+    margin: 8px 0 0;
+    color: gray;
+}
+.expense {
+    color: #c03955;
+    display: flex;
+    margin-left: auto;
+}
+.income {
+    color: #15966b;
+    margin-left: auto;
+}
+.bottom-section {
+    display: flex;
+    gap: 65px;
+    width: stretch;
+}
+.box {
+    display: flex;
+}
+
+.boxx {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 9px 8px 25px 2px #e3dff2;
+}
+.chart-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.chart-img {
+    width: 57%;
+}
+.categories {
+    min-width: 130px;
+}
+
+.categories p {
+    margin: 17px 0;
+    font-size: 13px;
+}
+
+.categories b {
+    float: right;
+}

@@ -1,0 +1,65 @@
+.addtransaction {
+  width: 100%;
+}
+.transaction-page {
+    display: flex;
+    background: #f5f6fc;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    width: 100%;
+}
+.main-content {
+  padding : 158px 168px 53px 78px;
+}
+.main-content h1 {
+  color: #10252feb;
+  margin-bottom: 10px;
+}
+.main-content p {
+  color: #3c5ddefc;
+  margin-bottom: 30px;
+}
+.form {
+  max-width: 750px;
+}
+.label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 10px;
+  margin-top: 20px;
+}
+
+.input, select, textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  background: white;
+}
+
+.flex-row {
+  display: flex;
+  gap: 25px;
+}
+.textarea {
+  height: 90px;
+}
+
+.save-btn {
+  width: 100%;
+  padding: 15px;
+  margin-top: 25px;
+  background: #354dc0;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.save-btn:hover {
+  background: #263a9e;
+}
+.selectt {
+  margin-left: 10px;
+}

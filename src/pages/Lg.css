@@ -1,0 +1,275 @@
+.login-sec {
+  height: 100vh;
+  display: block;
+  width: 100%;
+}
+
+.login-container {
+  height: 100%;
+}
+
+.login-page {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.right-login {
+  width: 50%;
+  background-color: white;
+  padding: 11%;
+  border: none;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+
+}
+
+.Logo {
+  color: rgb(43, 0, 128);
+  align-items: center;
+  margin-left: 10px;
+  font-size: 65px;
+  font-family: math;
+  font-weight: 900;
+}
+
+.heading {
+  flex-direction: column;
+  position: relative;
+  margin: auto;
+}
+
+.small-head {
+  font-size: 15px;
+  text-align: center;
+  color: #564f98;
+  margin-top: -48px;
+  margin-left: -45px;
+}
+
+.wallet-icon {
+     color: blue;
+    font-size: 89px;
+    margin-bottom: -68px;
+    margin-left: -11px;
+    margin-top: 29px;
+}
+
+.login-title {
+  padding: 10px 40px;
+  background: rgb(87, 5, 195);
+  color: white;
+  border: none;
+  border-radius: 5px 0px 0px 5px;
+  width: 50%;
+}
+
+.register {
+    display: content;
+    color: blue;
+
+}
+.registerr {
+  padding: 10px 40px;
+  background-color: rgba(205, 205, 221, 0.533);
+  color: blue;
+  border: none;
+  border-radius: 0px 5px 5px 0px;
+  font-weight: 500;
+  width: 33%;
+  text-align: center;
+  text-decoration: none;
+}
+  
+.login-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.text {
+    width: 90%;
+    padding: 12px;
+    margin: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+.title {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.login-tab {
+  width: 100%;
+  background: rgb(99, 89, 171);
+  color: white;
+  border: none;
+  margin: 10px;
+  border-radius: 5px;
+  height: 34px;
+}
+
+.left-login {
+  width: 50%;
+  display: flex;
+  padding-left: 0%;
+  background-color: white;
+  justify-content: center;
+  padding: 7%;
+  position: relative;
+}
+
+.ques {
+  font-size: 15px;
+  color: rgba(74, 74, 208, 0.893);
+  margin: 10px;
+}
+
+.left-login-absolute {
+  background-color: rgba(151, 168, 192, 1);
+  height: 88%;
+  width: 87%;
+  position: absolute;
+  border-radius: 0 56% 56% 0;
+  transform: scale(1.6);
+  z-index: 0;
+  margin-left: -160px;
+}
+
+.heading-icon {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.titles {
+  display: flex;
+  flex-direction: row;
+  padding: 20px;
+  align-items: center;
+}
+
+.titles h3 {
+  color: #6464de;
+  font-size: 12px;
+  margin-top: 26px;
+}
+
+@media (min-width:769px) and (max-width:1024px) {
+
+  .login-container {
+    width: 100%;
+  }
+
+  .left-login {
+    padding: 120px 20px 120px 30px;
+  }
+
+  .left-login-absolute {
+    padding: 30px;
+    top: 0px;
+  }
+
+  .Logo {
+    font-size: 28px;
+    margin-left: 16px;
+    margin-top: 10px;
+    text-align: left;
+  }
+
+  .wallet-ic {
+    width: 100%;
+    font-size: 60px;
+    max-width: 60px;
+    min-width: 60px;
+    top: -8px;
+  }
+
+  .image img {
+    position: relative;
+    left: -50px;
+    top: 20px;
+  }
+
+  .small-head {
+    font-size: 16px;
+    text-align: left;
+    margin-left: 16px;
+    width: 200px;
+    margin-top: 8px;
+  }
+
+  .ques {
+    font-size: 15px;
+  }
+
+  .heading {
+    width: 85%;
+  }
+}
+
+@media (min-width:425px) and (max-width:768px) {
+
+  .login-container {
+    width: 100%;
+  }
+
+  .left-login {
+    padding: 20px;
+    flex-direction: column;
+    width: auto;
+
+  }
+
+  .wallet-ic {
+    margin: 0 auto;
+    font-size: 46px;
+    top: -12px;
+
+  }
+
+  .Logo {
+    font-size: 40px;
+    margin: -9px;
+    margin-top: -6px;
+  }
+
+  .left-login-absolute {
+    margin: -10px;
+    background-color: rgba(151, 168, 192, 1);
+    height: calc(100% + 50px);
+    width: 40%;
+    position: absolute;
+    border-radius: 0 25% 91% 0;
+    transform: scale(4.6);
+    z-index: 0;
+  }
+
+  .title {
+    margin-top: 32px;
+  }
+
+  .image img {
+    display: none;
+  }
+
+  .login-page {
+    flex-direction: column;
+  }
+
+  .right-login {
+    align-items: center;
+    padding: 0;
+    text-align: center;
+    width: auto;
+    margin: 0 20px;
+    background-color: transparent;
+    box-shadow: unset;
+    position: relative;
+    border-radius: 40px;
+  }
+
+
+}
