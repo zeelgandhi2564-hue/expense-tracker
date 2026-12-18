@@ -1,0 +1,169 @@
+.transaction-history {
+  width: 100%;
+}
+
+.history-page {
+  display: flex;
+  background: #f5f6fc;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  width: 100%;
+}
+
+.heaad {
+  display: flex;
+  width: 100%;
+}
+
+.main {
+  flex: 1;
+  padding: 35px;
+}
+
+.header-opt {
+  width: 80%;
+  display: flex;
+  align-items: center;
+}
+
+.main h1 {
+  color: #29205f;
+  margin-bottom: 10px;
+  font-size: 34px;
+  font-weight: bolder;
+  font-family: system-ui
+}
+
+.main p {
+  color: #777;
+}
+
+.search {
+  display: flex;
+  gap: 37px;
+  margin: 27px 253px;
+}
+
+.magnifier {
+  font-size: 25px;
+  color: blue;
+  margin-right: -38px;
+  z-index: 1;
+}
+
+.srch {
+  margin: 5px;
+}
+
+.search input {
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding-left: 41px;
+
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  font-family: Arial;
+}
+
+.table th {
+    background-color: #d0dae4;
+    color: #333;
+    text-align: left;
+    padding: 12px;
+    font-size: 20px;
+    font-weight: 900;
+    border-bottom: 2px solid #dee2e6;
+    font-family: initial;
+}
+
+.table td {
+    padding: 12px;
+    text-align: left;
+    font-family: cursive;
+    border-bottom: 1px solid #dee2e6;
+    font-size: 14px;
+}
+
+.table tbody tr:hover {
+  background-color: #f5f5f5;
+}
+
+.success {
+  background-color: #d1e7dd;
+  color: #0f5132;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.warning {
+  background-color: #fff3cd;
+  color: #664d03;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.danger {
+  background-color: #f8d7da;
+  color: #842029;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.search select {
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: white;
+  width: 40%;
+}
+
+.transaction {
+  padding: 25px;
+  background-color: #f7f5ff;
+  border-radius: 10px;
+}
+
+.heading {
+  background-color: #e9e3ff;
+  padding: 15px;
+  font-weight: bold;
+  color: #30216b;
+  border-radius: 8px;
+}
+
+.details {
+  display: flex;
+  justify-content: space-between;
+  background-color: white;
+  padding: 18px 15px;
+  margin-top: 10px;
+  border-radius: 8px;
+  color: #333;
+}
+
+.expense {
+  color: red;
+  font-weight: bold;
+}
+
+.income {
+  color: green;
+  font-weight: bold;
+}
+
+.table button {
+  padding: 10px 20px;
+  margin: 20px 5px;
+  background-color: #6742ce;
+  color: white;
+  border: none;
+  border-radius: 6px;
+}
+
+.table button:hover {
+  background-color: #30216b;
+}

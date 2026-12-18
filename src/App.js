@@ -4,6 +4,7 @@ import Dashboard from "./pages/Dashboard.js";
 import { Route, Routes } from 'react-router-dom';
 import Register from './pages/Register.js'; 
 import Addtransaction from './pages/Add-transaction.js';
+import Transactionhistory from './pages/Thistory.js'; 
 
 function App(){
   return (
@@ -15,6 +16,7 @@ function App(){
       <Route path="/dashboard" element={<Dashboard />} /> 
       <Route path="/register" element={<Register />} />
       <Route path="/add-transaction" element={<Addtransaction />} />
+      <Route path="/transactionhistory" element={<Transactionhistory />} />
     </Routes>
     </div>
     </>
