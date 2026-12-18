@@ -5,14 +5,13 @@
 }
 
 .sidebar {
-
     width: 240px;
     background: #21134f;
     color: white;
     padding: 25px 15px;
     display: flex;
     flex-direction: column;
-  text-decoration: none;
+    text-decoration: none;
 }
 
 .wallet-ic {
@@ -33,6 +32,7 @@
     margin-bottom: 10px;
     font-size: 17px;
     border-radius: 10px;
+    cursor: pointer;
     font-family: system-ui;
 }
 
@@ -48,7 +48,20 @@
 .active-menu {
     color: #fff;
     list-style: none;
+    text-decoration: none;
 }
+
 .add-transaction {
     color: #fff;
+    text-decoration: none;
+}
+
+.t_history {
+    color: #fff;
+    text-decoration: none;
+}
+
+.analytics {
+    color: #fff;
+    text-decoration: none;
 }
