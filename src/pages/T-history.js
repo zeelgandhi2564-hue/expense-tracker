@@ -2,7 +2,7 @@ import "./T-history.css";
 import Sidebar from "../components/Sidebar";
 import { GiMagnifyingGlass } from "react-icons/gi";
 
-function TransactionHistory() {
+function T_history() {
     return (
         <>
             <section className="transaction-history">
@@ -56,14 +56,9 @@ function TransactionHistory() {
                         <button>Previous</button>
                         <button>1</button>
                         <button>Next</button>
-
                     </div>
-
-
-
                 </div>
-            </div>
-        </section >
+            </section >
         </>
     )
 }
