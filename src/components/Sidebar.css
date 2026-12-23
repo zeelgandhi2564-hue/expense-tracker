@@ -5,13 +5,17 @@
 }
 
 .sidebar {
-    width: 240px;
     background: #21134f;
     color: white;
-    padding: 25px 15px;
     display: flex;
+    position: sticky;
+    top: 0px;
+    left: 0PX;
+    height: 100vh;
     flex-direction: column;
     text-decoration: none;
+    width: 14%;
+    font-family: ui-monospace;
 }
 
 .wallet-ic {
@@ -28,12 +32,12 @@
 }
 
 .sidebar li {
-    padding: 15px 10px;
-    margin-bottom: 10px;
     font-size: 17px;
     border-radius: 10px;
-    cursor: pointer;
     font-family: system-ui;
+    padding: 0 !important;
+    margin-left: -41px;
+    text-align: center;
 }
 
 .sidebar li:hover {
@@ -45,11 +49,19 @@
     list-style: none;
 }
 
-.active-menu {
+.sidebar a {
+    border-radius: 10px;
+    display: block;
+    padding: 10px;
+    cursor: pointer;
     color: #fff;
-    list-style: none;
     text-decoration: none;
+
 }
+
+/* .menu a.active {
+    background-color: #7045d8;
+} */
 
 .add-transaction {
     color: #fff;
@@ -61,7 +73,11 @@
     text-decoration: none;
 }
 
-.analytics {
+.analytic {
     color: #fff;
     text-decoration: none;
+}
+.settings {
+    color: #fff;
+    width: 100%;
 }

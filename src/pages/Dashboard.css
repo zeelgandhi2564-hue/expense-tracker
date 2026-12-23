@@ -6,7 +6,7 @@
 }
 
 .Dashboard {
-    width:80%;
+    width:87%;
 }
 
 .dashboard {
@@ -20,11 +20,8 @@
 .sidebar {
     width: 20%;
     background: #21134f;
-    color: white;
-    padding: 25px 15px;
     display: flex;
     flex-direction: column;
-
 }
 .sidebar h2 {
     font-size: 37px;
@@ -63,9 +60,10 @@
 }
 
 .header h1 {
-    color: #21134f;
+    color: #30216f;
     font-size: 35px;
     font-family: math;
+    font-family: Georgia, 'Times New Roman', Times, serif;;
     margin-bottom: -5px;
 }
 
@@ -90,10 +88,11 @@
     flex-wrap: wrap;
     justify-content: space-between;
     margin-bottom: 25px;
-     padding: 25px;
+    padding-left: 0px;
+    padding-right: 0px;
     border-radius: 15px;
     text-align: center;
-    margin-top: -27px;
+    
 }
 
 .list h2 {

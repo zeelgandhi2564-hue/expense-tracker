@@ -1,0 +1,257 @@
+/* .settings {
+  width: 100%;
+}
+
+*/
+.settingscontainer {
+  width: 100%;
+  display: flex;
+} 
+
+.setting-page {
+  display: flex;
+  background-color: #f5f6fc;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  width: 86%;
+  flex-direction: column;
+  padding: 25px;
+}
+
+.content {
+  display: flex;
+  padding: 20px;
+}
+
+.setting-up {
+  font-size: 20px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  flex-direction: column;
+  margin-top: -9px;
+  display: flex;
+}
+
+  .setting-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+
+  .setting-header h1 {
+    color: #20164f;
+    font-size: 30px;
+  }
+
+  .notification-row p, .notification-row label {
+    color: #77708f;
+    /* margin-top: 22px; */
+  }
+
+  .top-section {
+    font-size: 22px;
+    width: 45px;
+    height: 45px;
+    background: #7041d8;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .settings-container {
+    display: flex;
+    gap: 25px;
+    align-items: start;
+  }
+
+  .card {
+     background: white;
+    padding: 25px;
+    width: 50%;
+    border-radius: 18px;
+    border: 1px solid #eee9ff;
+    box-shadow: 0 3px 12px #ddd8f5;
+    
+  }
+
+  .card-preferences h2, .notifications h2 {
+    color: #211750;
+    margin-bottom: 50px;
+    font-size: 23px;
+  }
+
+  .profile-setting {
+    display: flex;
+    align-items: center;
+    margin-bottom: 35px;
+  }
+
+  .profile-circle {
+    width: 110px;
+    height: 110px;
+    background: #7041d8;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 55px;
+  }
+
+  .profile-setting h3 {
+    color: #251653;
+    font-size: 24px;
+  }
+
+  .profile-setting p {
+    color: #777;
+    margin: 8px 0;
+  }
+
+  .photo-btn {
+    background: #f3efff;
+    color: #7041d8;
+    border: 1px solid #ded4f7;
+    padding: 12px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+
+  .card-preferences label, .notifications label {
+    display: block;
+    color: #39305f;
+    font-weight: 900;
+    margin-bottom: 10px;
+  }
+
+  .account input {
+    width: 90%;
+    padding: 15px;
+    border: 2px solid #e6e0f5;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    font-size: 16px;
+    color: #39305f;
+    background: white;
+  }
+
+  .update-btn {
+    width: 100%;
+    padding: 15px;
+    background: #6840df;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+  }
+
+  .right-section {
+    gap: 25px;
+    width: 50%;
+    display: flex;
+    flex-direction: row;
+  }
+
+  .theme {
+    display: flex;
+    background: #f5f2ff;
+    /* padding: 5px; */
+    border-radius: 12px;
+    margin-bottom: 30px;
+  }
+
+  .theme button {
+    width: 50%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    font-size: 17px;
+  }
+
+  .light {
+    background: #6840df;
+    color: white;
+  }
+
+  .dark {
+    background: transparent;
+    color: #29205f;
+  }
+
+  .option {
+    /* display: flex; */
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+    gap: 15px;
+  }
+
+  .option select {
+    width: 55%;
+    padding: 14px;
+    border: 2px solid #e6e0f5;
+    border-radius: 10px;
+    font-size: 16px;
+    color: #29205f;
+    background: white;
+  }
+
+  .bell-icon {
+    color: #eaaa0c;
+    top: 5px;
+    position: relative;
+  }
+.notifications{
+  display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0;
+    background: transparent;
+    box-shadow: none;
+    border: none;
+ }
+
+  .notifications h2 {
+    font-size: 20px;
+    margin-bottom: 30px;
+    text-align: left;
+  }
+
+  .notification-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: auto;
+    width: 100%;
+  }
+  .notification-en{
+    display: flex;
+    align-items: center;
+
+  }
+
+  .notification-row p{
+
+  }
+
+  .notification-row input {
+    width: 45px;
+    height: 25px;
+    accent-color: #6840df;
+  }
+  .card-preferences{
+    background: white;
+    padding: 25px;
+    width: 100%;
+    border-radius: 18px;
+    border: 1px solid #eee9ff;
+    box-shadow: 0 3px 12px #ddd8f5;
+  }
+  .option label{
+    display: block;
+    /* color: red; */
+  }

@@ -1,5 +1,5 @@
 import { IoIosWallet } from "react-icons/io";
-import { Link, useNavigate } from "react-router-dom";
+import { NavLink, useNavigate } from "react-router-dom";
 import "./Sidebar.css";
 
 function Sidebar() {
@@ -12,16 +12,17 @@ function Sidebar() {
                         <IoIosWallet className="wallet-ic" />
                         <h2>Expense Tracker</h2>
                         <ul>
-                            <li className="active-menu"> {<Link to="/dashboard" className="dash">Dashboard</Link>}</li>
-                            <li className="menu"> {<Link to="/add-transaction" className="add-transaction">Add Transaction</Link>}</li>
-                            <li className="menu"> {<Link to="/transactionhistory" className="t_history">Transaction History</Link>}</li>
-                            <li className="menu"> {<Link to="/analytics" className="analytics">Expense Analytics</Link>}</li>
-                            <li className="menu">Budget & Savings</li>
-                            <li className="menu">Profile & Settings</li>
+                            <li className="menu"> {<NavLink to="/dashboard" className="dash">Dashboard</NavLink>}</li>
+                            <li className="menu"> {<NavLink to="/add-transaction" className="add-transaction">Add Transaction</NavLink>}</li>
+                            <li className="menu"> {<NavLink to="/transactionhistory" className="t_history">Transaction History</NavLink>}</li>
+                            <li className="menu"> {<NavLink to="/analytics" className="analytic">Expense Analytics</NavLink>}</li>
+                            <li className="menu"> {<NavLink to="/notification" className="notification">Notification</NavLink>}</li>
+                            <li className="menu"> {<NavLink to="/savings" className="saving">Budget & Savings</NavLink>}</li>
+                            <li className="menu"> {<NavLink to="/settings" className="settings">Settings</NavLink>}</li>
                         </ul>
                         <button className="logout" onClick={()=>{navigate('/login')}}>Logout</button>
                     </div>
-           
+        
         </>
     )
 }
